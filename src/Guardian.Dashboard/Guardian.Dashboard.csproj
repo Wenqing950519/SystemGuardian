@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>SystemGuardian.Dashboard</AssemblyName>
+    <RootNamespace>Guardian.Dashboard</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\..\assets\guardian.ico</ApplicationIcon>
+    <AssemblyTitle>System Guardian 監控中心</AssemblyTitle>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>false</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="System.GC.ConserveMemory" Value="5" />
+    <Resource Include="..\..\assets\guardian.ico" Link="guardian.ico" />
+    <ProjectReference Include="..\Guardian.Core\Guardian.Core.csproj" />
+  </ItemGroup>
+</Project>

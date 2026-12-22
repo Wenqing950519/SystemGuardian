@@ -1,0 +1,16 @@
+# 建置產物
+dist/
+bin/
+obj/
+artifacts/
+
+# 編輯器
+.vs/
+.vscode/
+*.user
+
+# 執行時產生的資料
+*.db
+*.db-*
+*.log
+last-reminder.txt
